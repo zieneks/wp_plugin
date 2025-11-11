@@ -1,0 +1,65 @@
+/* Books Plugin Styles - estetyczne i responsywne */
+
+.book-single {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.book-single h1 {
+    font-size: 2.2em;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+
+.book-single p {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.book-single .content {
+    font-size: 1em;
+    line-height: 1.6;
+    color: #333;
+}
+
+.books-archive {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.book-item {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.book-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.book-item h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #0073aa;
+}
+
+.book-item h2 a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.book-item p {
+    font-size: 0.95em;
+    color: #666;
+}
